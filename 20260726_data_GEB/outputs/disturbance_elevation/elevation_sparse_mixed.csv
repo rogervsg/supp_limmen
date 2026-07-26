@@ -1,0 +1,2401 @@
+year,species,zone,elev_mid,accumulated_disturbed_ha,baseline_total_ha,elev_min,elev_max
+2010,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.175,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.225,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.275,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.325,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.375,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.425,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.475,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.525,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.575,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.625,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.675,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.725,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.775,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.825,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.875,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.925,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,0.975,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.025,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.075,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.125,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.175,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.275,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.375,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.125,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.175,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.225,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.275,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.325,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.375,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.425,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.475,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.525,0.1801,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.575,0.1801,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.625,0.3602,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.675,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.725,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.775,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.825,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.875,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.925,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,0.975,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.025,0.2702,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.075,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.125,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.175,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.275,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2011,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.125,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.225,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.275,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.325,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.375,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.425,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.475,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.525,0.1801,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.575,0.1801,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.625,0.3602,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.675,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.725,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.775,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.825,0.1801,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.875,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.925,0.3602,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,0.975,0.2702,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.025,0.4503,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.075,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.125,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.175,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.275,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2012,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.125,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.225,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.275,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.325,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.375,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.425,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.475,0.1801,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.525,0.1801,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.575,0.1801,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.625,0.3602,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.675,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.725,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.775,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.825,0.2702,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.875,0.1801,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.925,0.5403,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,0.975,0.9006,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.025,0.6304,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.075,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.125,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.275,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2013,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.175,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.225,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.275,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.325,0.0901,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.375,0.0901,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.425,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.475,0.1801,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.525,0.0901,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.575,0.1801,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.625,0.3602,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.675,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.725,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.775,0.1801,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.825,0.3602,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.875,0.4503,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.925,0.9006,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,0.975,0.9906,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.025,0.8105,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.125,0.1801,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.275,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2014,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.175,0.0901,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.225,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.275,0.0901,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.325,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.375,0.0901,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.425,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.475,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.525,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.575,0.6304,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.625,0.5404,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.675,0.5403,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.725,1.1707,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.775,1.3508,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.825,1.621,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.875,1.531,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.925,1.9813,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,0.975,1.8012,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.025,1.0807,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.075,0.2702,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.125,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.275,0.1801,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2015,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.225,0.2702,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.275,0.3602,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.325,0.7204,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.375,0.5403,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.425,0.8105,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.475,1.1707,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.525,1.621,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.575,3.0618,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.625,2.7016,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.675,3.0618,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.725,2.0713,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.775,1.711,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.825,2.2514,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.875,1.621,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.925,1.9813,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,0.975,1.8912,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.025,1.0807,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.075,0.2702,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.125,0.2702,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.275,0.1801,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2016,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.225,0.1801,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.275,0.3602,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.325,0.7204,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.375,0.5403,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.425,0.8105,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.475,1.1707,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.525,1.621,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.575,2.9718,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.625,2.7016,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.675,2.9718,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.725,1.8011,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.775,1.4409,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.825,1.7111,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.875,1.2608,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.925,1.9813,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,0.975,1.7111,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.025,0.8105,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.075,0.2702,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.125,0.2702,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.275,0.0901,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2017,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.225,0.1801,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.275,0.3602,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.325,0.7204,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.375,0.4503,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.425,0.8105,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.475,1.0807,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.525,1.621,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.575,2.9718,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.625,2.8818,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.675,2.9718,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.725,1.9812,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.775,1.3508,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.825,1.621,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.875,1.2608,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.925,1.9813,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,0.975,1.8012,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.025,0.7205,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.125,0.2702,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.275,0.0901,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.425,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2018,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.225,0.4503,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.275,0.5403,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.325,0.8105,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.375,0.5403,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.425,0.9906,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.475,1.4409,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.525,2.0713,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.575,3.332,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.625,3.242,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.675,3.332,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.725,2.2514,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.775,1.5309,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.825,1.9812,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.875,1.7111,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.925,2.2514,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,0.975,2.1614,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.025,0.9006,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.125,0.4503,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.175,0.3602,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.275,0.1801,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.425,0.0901,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2019,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.225,0.4503,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.275,0.5403,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.325,0.8105,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.375,0.5403,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.425,0.8105,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.475,1.2608,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.525,2.0713,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.575,3.332,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.625,3.1519,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.675,3.332,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.725,2.1613,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.775,1.5309,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.825,1.9812,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.875,1.7111,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.925,2.2514,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,0.975,2.1614,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.025,0.9006,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.125,0.4503,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.175,0.3602,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.275,0.1801,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.425,0.0901,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2020,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.225,0.2702,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.275,0.2702,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.325,0.6304,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.375,0.3602,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.425,0.4503,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.475,0.6304,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.525,0.9006,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.575,1.9812,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.625,1.9812,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.675,2.1613,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.725,1.621,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.775,1.1707,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.825,0.9906,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.875,0.9006,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.925,1.4409,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,0.975,1.7111,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.025,0.8105,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.125,0.1801,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.175,0.2702,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.275,0.0901,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.425,0.0901,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.625,0.0901,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2021,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.225,0.2702,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.275,0.2702,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.325,0.6304,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.375,0.3602,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.425,0.4503,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.475,0.5403,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.525,0.9006,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.575,1.4409,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.625,1.5309,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.675,1.4409,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.725,1.3508,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.775,0.9906,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.825,0.9006,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.875,0.6304,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.925,0.9906,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,0.975,0.8105,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.025,0.6304,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.125,0.1801,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.175,0.2702,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.275,0.0901,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.425,0.0901,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2022,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.225,0.2702,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.275,0.2702,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.325,0.6304,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.375,0.3602,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.425,0.2702,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.475,0.4503,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.525,0.5403,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.575,0.9006,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.625,1.1707,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.675,0.9005,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.725,1.0807,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.775,0.8105,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.825,0.9906,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.875,0.6304,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.925,0.9906,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,0.975,0.8105,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.025,0.6304,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.125,0.1801,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.175,0.2702,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.275,0.0901,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.425,0.0901,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2023,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.025,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.075,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.125,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.175,0.1801,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.225,0.2702,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.275,0.2702,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.325,0.6304,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.375,0.3602,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.425,0.2702,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.475,0.4503,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.525,0.4503,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.575,0.8105,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.625,1.0807,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.675,0.8105,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.725,1.0807,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.775,0.7204,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.825,0.8105,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.875,0.3602,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.925,0.9006,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,0.975,0.6304,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.025,0.4503,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.075,0.1801,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.125,0.1801,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.175,0.1801,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.225,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.275,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.325,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.375,0.0901,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.425,0.0901,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.475,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.525,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.575,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.625,0,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.675,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.725,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.775,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.825,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.875,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.925,,47.0989,0.125,1.625
+2024,Sparse Avicennia,Seaward,1.975,,47.0989,0.125,1.625
+2010,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.675,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.725,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.775,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.825,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.875,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.925,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,0.975,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.025,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.075,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.125,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.175,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.225,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.275,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.375,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.425,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.475,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.625,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.825,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.875,0,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2010,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.625,0.1801,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.675,0.2702,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.725,0.8105,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.775,1.1708,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.825,4.0527,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.875,4.9532,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.925,7.9251,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,0.975,4.5029,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.025,2.7918,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.075,1.7111,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.125,1.1708,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.175,0.2702,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.225,0.1801,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.275,0.1801,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.375,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.475,0.1801,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2011,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.625,0.1801,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.675,0.3602,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.725,0.9006,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.775,1.2608,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.825,4.593,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.875,7.8351,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.925,10.807,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,0.975,8.1053,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.025,4.1427,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.075,2.7017,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.125,1.7111,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.175,0.6304,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.225,0.1801,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.275,0.1801,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.475,0.2702,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2012,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.475,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.625,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.675,0.2702,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.725,0.3602,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.775,1.2608,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.825,4.8632,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.875,9.0959,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.925,13.4187,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,0.975,12.5181,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.025,4.8631,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.075,3.6023,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.125,1.9813,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.175,0.7205,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.225,0.2702,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.275,0.1801,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.475,0.3602,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2013,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.475,0.0901,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.525,0.1801,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.625,0.3602,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.675,0.2702,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.725,1.0807,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.775,2.9719,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.825,9.4562,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.875,16.1205,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.925,20.0829,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,0.975,18.2817,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.025,6.6643,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.075,4.3228,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.125,1.9813,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.175,0.5404,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.225,0.2702,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.275,0.1801,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.475,0.1801,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2014,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.475,0.0901,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.525,0.1801,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.625,0.3602,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.675,0.2702,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.725,1.8912,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.775,4.1426,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.825,11.7976,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.875,20.353,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.925,25.3962,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,0.975,20.443,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.025,7.1146,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.075,4.4128,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.125,2.0714,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.175,0.7205,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.225,0.2702,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.275,0.1801,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.475,0.1801,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2015,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.525,0.0901,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.625,0.0901,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.675,0.3602,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.725,1.8011,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.775,3.9625,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.825,11.4373,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.875,20.2629,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.925,25.036,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,0.975,19.1822,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.025,6.304,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.075,3.7824,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.125,1.9813,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.175,0.6304,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.225,0.2702,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.275,0.1801,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.375,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.475,0.1801,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2016,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.525,0.0901,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.675,0.3602,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.725,0.7205,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.775,2.5216,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.825,8.3754,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.875,14.4092,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.925,20.353,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,0.975,16.2104,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.025,5.2234,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.075,3.3322,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.125,1.8012,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.175,0.6304,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.225,0.2702,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.275,0.0901,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.375,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.475,0.1801,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2017,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.525,0.0901,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.675,0.3602,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.725,0.8105,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.775,2.6116,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.825,8.4654,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.875,14.9495,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.925,19.9027,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,0.975,16.3004,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.025,5.3134,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.075,3.4222,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.125,1.8012,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.175,0.6304,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.225,0.1801,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.275,0.0901,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.375,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.475,0.2702,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2018,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.475,0.1801,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.525,0.1801,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.625,0.3602,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.675,0.5403,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.725,2.4315,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.775,4.0525,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.825,10.5367,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.875,17.8313,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.925,23.2347,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,0.975,19.9927,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.025,6.6643,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.075,4.4128,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.125,2.4316,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.175,0.9906,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.225,0.3602,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.275,0.3602,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.475,0.3602,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2019,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.475,0.1801,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.525,0.1801,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.625,0.3602,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.675,0.4503,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.725,1.9813,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.775,4.0525,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.825,10.3566,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.875,17.9214,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.925,23.1447,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,0.975,19.8126,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.025,6.6643,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.075,4.3228,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.125,2.4316,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.175,0.9006,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.225,0.3602,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.275,0.3602,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.475,0.3602,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2020,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.675,0.1801,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.725,0.3602,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.775,2.3415,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.825,6.214,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.875,11.1671,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.925,16.2103,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,0.975,13.7788,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.025,5.0432,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.075,3.3321,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.125,1.7111,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.175,0.3602,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.225,0.1801,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.275,0.0901,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.475,0.2702,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2021,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.675,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.725,0.1801,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.775,1.2608,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.825,4.9532,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.875,8.4653,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.925,11.3472,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,0.975,9.1858,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.025,3.062,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.075,1.7111,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.125,0.8105,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.175,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.225,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.275,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.475,0.2702,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2022,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.675,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.725,0.1801,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.775,1.2608,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.825,4.8631,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.875,9.8163,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.925,13.5086,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,0.975,10.0864,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.025,3.6023,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.075,2.2515,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.125,0.9906,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.175,0.2702,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.225,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.275,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.375,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.475,0.2702,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2023,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.025,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.075,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.125,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.175,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.225,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.275,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.325,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.375,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.425,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.475,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.525,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.575,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.625,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.675,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.725,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.775,1.0807,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.825,4.1427,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.875,7.6549,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.925,12.0677,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,0.975,7.9251,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.025,3.5123,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.075,1.6211,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.125,0.8105,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.175,0.2702,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.225,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.275,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.325,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.375,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.425,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.475,0.2702,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.525,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.575,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.625,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.675,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.725,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.775,0,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.825,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.875,0.0901,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.925,,127.6109,0.375,1.875
+2024,Sparse Avicennia,Landward,1.975,,127.6109,0.375,1.875
+2010,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.375,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.425,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.475,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.525,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.575,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.625,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.675,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.725,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.775,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.825,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.875,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.925,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,0.975,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.025,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2010,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.375,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.425,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.475,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.525,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.575,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.625,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.675,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.725,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.775,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.825,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.875,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.925,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,0.975,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.025,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2011,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.375,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.425,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.475,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.525,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.575,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.625,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.675,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.725,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.775,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.825,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.875,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.925,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,0.975,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.025,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2012,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.375,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.425,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.475,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.525,0.0901,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.575,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.625,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.675,0.0901,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.725,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.775,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.825,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.875,0.1801,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.925,0.1801,39.7147,0.325,1.275
+2013,Mixed,Seaward,0.975,0.4503,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.025,0.0901,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2013,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.375,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.425,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.475,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.525,0.0901,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.575,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.625,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.675,0.0901,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.725,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.775,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.825,0.0901,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.875,0.1801,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.925,0.0901,39.7147,0.325,1.275
+2014,Mixed,Seaward,0.975,0.3602,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.025,0.2702,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2014,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.375,0,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.425,0,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.475,0.0901,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.525,0.2702,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.575,0.0901,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.625,0.0901,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.675,0.4503,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.725,1.0807,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.775,0.7204,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.825,0.5403,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.875,1.2608,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.925,0.4503,39.7147,0.325,1.275
+2015,Mixed,Seaward,0.975,0.6304,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.025,0.7205,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.075,0.0901,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.175,0.0901,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2015,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.375,0.1801,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.425,0.6304,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.475,1.0807,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.525,2.2514,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.575,2.7017,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.625,3.3321,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.675,3.1519,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.725,4.3227,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.775,2.7016,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.825,0.9906,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.875,1.8011,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.925,1.1708,39.7147,0.325,1.275
+2016,Mixed,Seaward,0.975,0.9906,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.025,0.8105,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.075,0.0901,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.175,0.0901,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2016,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.375,0.1801,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.425,0.6304,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.475,0.9006,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.525,2.1613,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.575,2.5216,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.625,3.0619,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.675,2.7917,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.725,4.0525,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.775,2.4315,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.825,0.9006,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.875,1.8011,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.925,1.0807,39.7147,0.325,1.275
+2017,Mixed,Seaward,0.975,0.9906,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.025,0.7205,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2017,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.425,0.6304,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.475,0.8105,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.525,1.9812,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.575,2.2514,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.625,3.0619,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.675,2.5215,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.725,3.5122,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.775,2.1613,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.825,0.7205,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.875,1.621,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.925,0.9006,39.7147,0.325,1.275
+2018,Mixed,Seaward,0.975,0.9906,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.025,0.7205,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.125,0,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.175,0,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2018,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.425,0.6304,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.475,0.9006,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.525,1.9812,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.575,2.4315,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.625,3.242,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.675,2.6116,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.725,3.6923,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.775,2.7917,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.825,1.0807,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.875,1.7111,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.925,1.1708,39.7147,0.325,1.275
+2019,Mixed,Seaward,0.975,1.0807,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.025,0.9906,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.075,0.1801,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.125,0.0901,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.175,0.2702,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.225,0.0901,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.275,0.0901,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2019,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.425,0.5403,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.475,0.8105,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.525,1.8912,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.575,2.3414,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.625,3.242,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.675,2.5216,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.725,3.6022,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.775,2.5216,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.825,1.0807,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.875,1.7111,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.925,1.1708,39.7147,0.325,1.275
+2020,Mixed,Seaward,0.975,1.0807,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.025,0.9906,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.075,0.1801,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.125,0.0901,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.175,0.2702,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.225,0.0901,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.275,0.0901,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2020,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.425,0.3602,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.475,0.6304,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.525,1.4409,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.575,1.3508,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.625,2.0713,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.675,1.1707,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.725,2.0713,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.775,1.0807,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.825,0.4503,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.875,1.1708,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.925,0.7205,39.7147,0.325,1.275
+2021,Mixed,Seaward,0.975,0.9006,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.025,0.7205,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.075,0.0901,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.125,0.0901,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.175,0.2702,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.225,0.0901,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2021,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.425,0.1801,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.475,0.6304,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.525,1.3508,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.575,1.0807,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.625,1.7111,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.675,0.9006,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.725,1.621,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.775,0.8105,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.825,0.3602,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.875,0.8105,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.925,0.2702,39.7147,0.325,1.275
+2022,Mixed,Seaward,0.975,0.4503,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.025,0.5403,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.125,0.0901,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.175,0.1801,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2022,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.425,0.0901,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.475,0.6304,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.525,1.3508,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.575,0.9906,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.625,1.7111,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.675,0.6304,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.725,1.4409,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.775,0.5403,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.825,0.3602,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.875,0.7205,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.925,0.2702,39.7147,0.325,1.275
+2023,Mixed,Seaward,0.975,0.4503,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.025,0.5403,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.125,0.0901,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.175,0.1801,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2023,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.025,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.075,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.125,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.175,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.225,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.275,,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.325,0,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.375,0.0901,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.425,0.1801,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.475,0.6304,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.525,1.2608,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.575,0.9906,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.625,1.2608,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.675,0.6304,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.725,1.2608,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.775,0.5403,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.825,0.3602,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.875,0.7205,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.925,0.1801,39.7147,0.325,1.275
+2024,Mixed,Seaward,0.975,0.4503,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.025,0.5403,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.075,0,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.125,0.0901,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.175,0.0901,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.225,0,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.275,0,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.325,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.375,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.425,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.475,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.525,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.575,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.625,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.675,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.725,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.775,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.825,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.875,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.925,,39.7147,0.325,1.275
+2024,Mixed,Seaward,1.975,,39.7147,0.325,1.275
+2010,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2010,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2010,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2010,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2010,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2010,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.725,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.775,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.825,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.875,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.925,0,134.6368,0.275,1.925
+2010,Mixed,Landward,0.975,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.025,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.075,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.125,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.175,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.225,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.375,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.625,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2010,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2011,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2011,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2011,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2011,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2011,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2011,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.725,0.0901,134.6368,0.275,1.925
+2011,Mixed,Landward,0.775,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.825,0,134.6368,0.275,1.925
+2011,Mixed,Landward,0.875,0.5404,134.6368,0.275,1.925
+2011,Mixed,Landward,0.925,1.7111,134.6368,0.275,1.925
+2011,Mixed,Landward,0.975,0.5404,134.6368,0.275,1.925
+2011,Mixed,Landward,1.025,0.0901,134.6368,0.275,1.925
+2011,Mixed,Landward,1.075,0.0901,134.6368,0.275,1.925
+2011,Mixed,Landward,1.125,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.175,0.0901,134.6368,0.275,1.925
+2011,Mixed,Landward,1.225,0.1801,134.6368,0.275,1.925
+2011,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.325,0.0901,134.6368,0.275,1.925
+2011,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2011,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2011,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2011,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2012,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2012,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2012,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2012,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2012,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2012,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2012,Mixed,Landward,0.725,0.1801,134.6368,0.275,1.925
+2012,Mixed,Landward,0.775,0.0901,134.6368,0.275,1.925
+2012,Mixed,Landward,0.825,0.0901,134.6368,0.275,1.925
+2012,Mixed,Landward,0.875,1.2608,134.6368,0.275,1.925
+2012,Mixed,Landward,0.925,2.972,134.6368,0.275,1.925
+2012,Mixed,Landward,0.975,1.441,134.6368,0.275,1.925
+2012,Mixed,Landward,1.025,0.2702,134.6368,0.275,1.925
+2012,Mixed,Landward,1.075,0.2702,134.6368,0.275,1.925
+2012,Mixed,Landward,1.125,0.0901,134.6368,0.275,1.925
+2012,Mixed,Landward,1.175,0.0901,134.6368,0.275,1.925
+2012,Mixed,Landward,1.225,0.2702,134.6368,0.275,1.925
+2012,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2012,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2012,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2012,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2013,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2013,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2013,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2013,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2013,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2013,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.475,0.0901,134.6368,0.275,1.925
+2013,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2013,Mixed,Landward,0.725,0.2702,134.6368,0.275,1.925
+2013,Mixed,Landward,0.775,0.1801,134.6368,0.275,1.925
+2013,Mixed,Landward,0.825,0.3602,134.6368,0.275,1.925
+2013,Mixed,Landward,0.875,2.8819,134.6368,0.275,1.925
+2013,Mixed,Landward,0.925,6.3942,134.6368,0.275,1.925
+2013,Mixed,Landward,0.975,4.0527,134.6368,0.275,1.925
+2013,Mixed,Landward,1.025,3.3322,134.6368,0.275,1.925
+2013,Mixed,Landward,1.075,0.9907,134.6368,0.275,1.925
+2013,Mixed,Landward,1.125,0.4503,134.6368,0.275,1.925
+2013,Mixed,Landward,1.175,0.1801,134.6368,0.275,1.925
+2013,Mixed,Landward,1.225,0.3602,134.6368,0.275,1.925
+2013,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2013,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2013,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2013,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2014,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2014,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2014,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2014,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2014,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2014,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.475,0.0901,134.6368,0.275,1.925
+2014,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2014,Mixed,Landward,0.725,0.4503,134.6368,0.275,1.925
+2014,Mixed,Landward,0.775,0.2702,134.6368,0.275,1.925
+2014,Mixed,Landward,0.825,1.531,134.6368,0.275,1.925
+2014,Mixed,Landward,0.875,5.8539,134.6368,0.275,1.925
+2014,Mixed,Landward,0.925,9.4563,134.6368,0.275,1.925
+2014,Mixed,Landward,0.975,6.5744,134.6368,0.275,1.925
+2014,Mixed,Landward,1.025,3.9626,134.6368,0.275,1.925
+2014,Mixed,Landward,1.075,1.3509,134.6368,0.275,1.925
+2014,Mixed,Landward,1.125,0.5404,134.6368,0.275,1.925
+2014,Mixed,Landward,1.175,0.1801,134.6368,0.275,1.925
+2014,Mixed,Landward,1.225,0.2702,134.6368,0.275,1.925
+2014,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2014,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2014,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2014,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2015,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2015,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2015,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2015,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2015,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2015,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.475,0.0901,134.6368,0.275,1.925
+2015,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2015,Mixed,Landward,0.725,0.5404,134.6368,0.275,1.925
+2015,Mixed,Landward,0.775,1.0807,134.6368,0.275,1.925
+2015,Mixed,Landward,0.825,5.1334,134.6368,0.275,1.925
+2015,Mixed,Landward,0.875,13.5989,134.6368,0.275,1.925
+2015,Mixed,Landward,0.925,19.0024,134.6368,0.275,1.925
+2015,Mixed,Landward,0.975,12.8784,134.6368,0.275,1.925
+2015,Mixed,Landward,1.025,6.3041,134.6368,0.275,1.925
+2015,Mixed,Landward,1.075,1.9813,134.6368,0.275,1.925
+2015,Mixed,Landward,1.125,0.8105,134.6368,0.275,1.925
+2015,Mixed,Landward,1.175,0.4503,134.6368,0.275,1.925
+2015,Mixed,Landward,1.225,0.3602,134.6368,0.275,1.925
+2015,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.325,0.0901,134.6368,0.275,1.925
+2015,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2015,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2015,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2015,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2016,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2016,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2016,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2016,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2016,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2016,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2016,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2016,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2016,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2016,Mixed,Landward,0.475,0.1801,134.6368,0.275,1.925
+2016,Mixed,Landward,0.525,0.0901,134.6368,0.275,1.925
+2016,Mixed,Landward,0.575,0.0901,134.6368,0.275,1.925
+2016,Mixed,Landward,0.625,0.0901,134.6368,0.275,1.925
+2016,Mixed,Landward,0.675,0.6304,134.6368,0.275,1.925
+2016,Mixed,Landward,0.725,1.7111,134.6368,0.275,1.925
+2016,Mixed,Landward,0.775,2.7918,134.6368,0.275,1.925
+2016,Mixed,Landward,0.825,5.8538,134.6368,0.275,1.925
+2016,Mixed,Landward,0.875,14.2292,134.6368,0.275,1.925
+2016,Mixed,Landward,0.925,22.3345,134.6368,0.275,1.925
+2016,Mixed,Landward,0.975,14.1393,134.6368,0.275,1.925
+2016,Mixed,Landward,1.025,5.9439,134.6368,0.275,1.925
+2016,Mixed,Landward,1.075,1.9813,134.6368,0.275,1.925
+2016,Mixed,Landward,1.125,0.9006,134.6368,0.275,1.925
+2016,Mixed,Landward,1.175,0.4503,134.6368,0.275,1.925
+2016,Mixed,Landward,1.225,0.3602,134.6368,0.275,1.925
+2016,Mixed,Landward,1.275,0.0901,134.6368,0.275,1.925
+2016,Mixed,Landward,1.325,0.0901,134.6368,0.275,1.925
+2016,Mixed,Landward,1.375,0.2702,134.6368,0.275,1.925
+2016,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2016,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2016,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2017,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2017,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2017,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2017,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2017,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2017,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2017,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2017,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2017,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2017,Mixed,Landward,0.475,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2017,Mixed,Landward,0.575,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,0.625,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,0.675,0.6304,134.6368,0.275,1.925
+2017,Mixed,Landward,0.725,1.4409,134.6368,0.275,1.925
+2017,Mixed,Landward,0.775,1.8011,134.6368,0.275,1.925
+2017,Mixed,Landward,0.825,2.7918,134.6368,0.275,1.925
+2017,Mixed,Landward,0.875,6.5742,134.6368,0.275,1.925
+2017,Mixed,Landward,0.925,13.8689,134.6368,0.275,1.925
+2017,Mixed,Landward,0.975,10.3567,134.6368,0.275,1.925
+2017,Mixed,Landward,1.025,4.0527,134.6368,0.275,1.925
+2017,Mixed,Landward,1.075,1.2608,134.6368,0.275,1.925
+2017,Mixed,Landward,1.125,0.7205,134.6368,0.275,1.925
+2017,Mixed,Landward,1.175,0.1801,134.6368,0.275,1.925
+2017,Mixed,Landward,1.225,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,1.275,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,1.325,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,1.375,0.2702,134.6368,0.275,1.925
+2017,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2017,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2017,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2018,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2018,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2018,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2018,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2018,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2018,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2018,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2018,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2018,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2018,Mixed,Landward,0.475,0.0901,134.6368,0.275,1.925
+2018,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2018,Mixed,Landward,0.575,0.0901,134.6368,0.275,1.925
+2018,Mixed,Landward,0.625,0.0901,134.6368,0.275,1.925
+2018,Mixed,Landward,0.675,0.6304,134.6368,0.275,1.925
+2018,Mixed,Landward,0.725,1.4409,134.6368,0.275,1.925
+2018,Mixed,Landward,0.775,1.8011,134.6368,0.275,1.925
+2018,Mixed,Landward,0.825,2.7017,134.6368,0.275,1.925
+2018,Mixed,Landward,0.875,6.7543,134.6368,0.275,1.925
+2018,Mixed,Landward,0.925,13.7789,134.6368,0.275,1.925
+2018,Mixed,Landward,0.975,10.0866,134.6368,0.275,1.925
+2018,Mixed,Landward,1.025,3.6924,134.6368,0.275,1.925
+2018,Mixed,Landward,1.075,0.9906,134.6368,0.275,1.925
+2018,Mixed,Landward,1.125,0.6304,134.6368,0.275,1.925
+2018,Mixed,Landward,1.175,0.0901,134.6368,0.275,1.925
+2018,Mixed,Landward,1.225,0.0901,134.6368,0.275,1.925
+2018,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2018,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2018,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2018,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2019,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2019,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2019,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2019,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2019,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2019,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2019,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2019,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2019,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2019,Mixed,Landward,0.475,0.1801,134.6368,0.275,1.925
+2019,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2019,Mixed,Landward,0.575,0.0901,134.6368,0.275,1.925
+2019,Mixed,Landward,0.625,0.2702,134.6368,0.275,1.925
+2019,Mixed,Landward,0.675,0.9006,134.6368,0.275,1.925
+2019,Mixed,Landward,0.725,2.2514,134.6368,0.275,1.925
+2019,Mixed,Landward,0.775,3.7824,134.6368,0.275,1.925
+2019,Mixed,Landward,0.825,8.4654,134.6368,0.275,1.925
+2019,Mixed,Landward,0.875,18.642,134.6368,0.275,1.925
+2019,Mixed,Landward,0.925,28.008,134.6368,0.275,1.925
+2019,Mixed,Landward,0.975,17.2012,134.6368,0.275,1.925
+2019,Mixed,Landward,1.025,7.8351,134.6368,0.275,1.925
+2019,Mixed,Landward,1.075,3.8725,134.6368,0.275,1.925
+2019,Mixed,Landward,1.125,2.7018,134.6368,0.275,1.925
+2019,Mixed,Landward,1.175,0.6304,134.6368,0.275,1.925
+2019,Mixed,Landward,1.225,0.4503,134.6368,0.275,1.925
+2019,Mixed,Landward,1.275,0.2702,134.6368,0.275,1.925
+2019,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.375,0.2702,134.6368,0.275,1.925
+2019,Mixed,Landward,1.425,0.0901,134.6368,0.275,1.925
+2019,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2019,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2019,Mixed,Landward,1.925,0.0901,134.6368,0.275,1.925
+2019,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2020,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2020,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2020,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2020,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2020,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2020,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2020,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2020,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2020,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2020,Mixed,Landward,0.475,0.1801,134.6368,0.275,1.925
+2020,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2020,Mixed,Landward,0.575,0.0901,134.6368,0.275,1.925
+2020,Mixed,Landward,0.625,0.0901,134.6368,0.275,1.925
+2020,Mixed,Landward,0.675,0.9006,134.6368,0.275,1.925
+2020,Mixed,Landward,0.725,1.9812,134.6368,0.275,1.925
+2020,Mixed,Landward,0.775,3.6923,134.6368,0.275,1.925
+2020,Mixed,Landward,0.825,8.5555,134.6368,0.275,1.925
+2020,Mixed,Landward,0.875,18.2818,134.6368,0.275,1.925
+2020,Mixed,Landward,0.925,27.7378,134.6368,0.275,1.925
+2020,Mixed,Landward,0.975,16.7509,134.6368,0.275,1.925
+2020,Mixed,Landward,1.025,7.7451,134.6368,0.275,1.925
+2020,Mixed,Landward,1.075,3.7825,134.6368,0.275,1.925
+2020,Mixed,Landward,1.125,2.7018,134.6368,0.275,1.925
+2020,Mixed,Landward,1.175,0.6304,134.6368,0.275,1.925
+2020,Mixed,Landward,1.225,0.4503,134.6368,0.275,1.925
+2020,Mixed,Landward,1.275,0.2702,134.6368,0.275,1.925
+2020,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.375,0.2702,134.6368,0.275,1.925
+2020,Mixed,Landward,1.425,0.0901,134.6368,0.275,1.925
+2020,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2020,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2020,Mixed,Landward,1.925,0.0901,134.6368,0.275,1.925
+2020,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2021,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2021,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2021,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2021,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2021,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2021,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2021,Mixed,Landward,0.675,0.6304,134.6368,0.275,1.925
+2021,Mixed,Landward,0.725,1.0807,134.6368,0.275,1.925
+2021,Mixed,Landward,0.775,1.4409,134.6368,0.275,1.925
+2021,Mixed,Landward,0.825,2.4315,134.6368,0.275,1.925
+2021,Mixed,Landward,0.875,4.7731,134.6368,0.275,1.925
+2021,Mixed,Landward,0.925,10.6268,134.6368,0.275,1.925
+2021,Mixed,Landward,0.975,7.9251,134.6368,0.275,1.925
+2021,Mixed,Landward,1.025,3.062,134.6368,0.275,1.925
+2021,Mixed,Landward,1.075,1.531,134.6368,0.275,1.925
+2021,Mixed,Landward,1.125,0.9006,134.6368,0.275,1.925
+2021,Mixed,Landward,1.175,0.2702,134.6368,0.275,1.925
+2021,Mixed,Landward,1.225,0.1801,134.6368,0.275,1.925
+2021,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.375,0.1801,134.6368,0.275,1.925
+2021,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2021,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2021,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2022,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2022,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2022,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2022,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2022,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2022,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2022,Mixed,Landward,0.675,0.2702,134.6368,0.275,1.925
+2022,Mixed,Landward,0.725,0.8105,134.6368,0.275,1.925
+2022,Mixed,Landward,0.775,1.1707,134.6368,0.275,1.925
+2022,Mixed,Landward,0.825,1.621,134.6368,0.275,1.925
+2022,Mixed,Landward,0.875,2.7918,134.6368,0.275,1.925
+2022,Mixed,Landward,0.925,6.304,134.6368,0.275,1.925
+2022,Mixed,Landward,0.975,4.9532,134.6368,0.275,1.925
+2022,Mixed,Landward,1.025,1.531,134.6368,0.275,1.925
+2022,Mixed,Landward,1.075,0.9906,134.6368,0.275,1.925
+2022,Mixed,Landward,1.125,0.0901,134.6368,0.275,1.925
+2022,Mixed,Landward,1.175,0.0901,134.6368,0.275,1.925
+2022,Mixed,Landward,1.225,0.0901,134.6368,0.275,1.925
+2022,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.375,0.0901,134.6368,0.275,1.925
+2022,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2022,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2022,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2023,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2023,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2023,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2023,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2023,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2023,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2023,Mixed,Landward,0.675,0.1801,134.6368,0.275,1.925
+2023,Mixed,Landward,0.725,0.7205,134.6368,0.275,1.925
+2023,Mixed,Landward,0.775,1.0807,134.6368,0.275,1.925
+2023,Mixed,Landward,0.825,1.621,134.6368,0.275,1.925
+2023,Mixed,Landward,0.875,3.4222,134.6368,0.275,1.925
+2023,Mixed,Landward,0.925,7.835,134.6368,0.275,1.925
+2023,Mixed,Landward,0.975,5.7637,134.6368,0.275,1.925
+2023,Mixed,Landward,1.025,2.3415,134.6368,0.275,1.925
+2023,Mixed,Landward,1.075,1.0807,134.6368,0.275,1.925
+2023,Mixed,Landward,1.125,0.1801,134.6368,0.275,1.925
+2023,Mixed,Landward,1.175,0.0901,134.6368,0.275,1.925
+2023,Mixed,Landward,1.225,0.1801,134.6368,0.275,1.925
+2023,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.375,0.0901,134.6368,0.275,1.925
+2023,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2023,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2023,Mixed,Landward,1.975,,134.6368,0.275,1.925
+2024,Mixed,Landward,0.025,,134.6368,0.275,1.925
+2024,Mixed,Landward,0.075,,134.6368,0.275,1.925
+2024,Mixed,Landward,0.125,,134.6368,0.275,1.925
+2024,Mixed,Landward,0.175,,134.6368,0.275,1.925
+2024,Mixed,Landward,0.225,,134.6368,0.275,1.925
+2024,Mixed,Landward,0.275,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.325,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.375,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.425,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.475,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.525,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.575,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.625,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.675,0,134.6368,0.275,1.925
+2024,Mixed,Landward,0.725,0.4503,134.6368,0.275,1.925
+2024,Mixed,Landward,0.775,0.9906,134.6368,0.275,1.925
+2024,Mixed,Landward,0.825,1.2608,134.6368,0.275,1.925
+2024,Mixed,Landward,0.875,2.1614,134.6368,0.275,1.925
+2024,Mixed,Landward,0.925,5.3134,134.6368,0.275,1.925
+2024,Mixed,Landward,0.975,3.8725,134.6368,0.275,1.925
+2024,Mixed,Landward,1.025,1.531,134.6368,0.275,1.925
+2024,Mixed,Landward,1.075,0.7205,134.6368,0.275,1.925
+2024,Mixed,Landward,1.125,0.0901,134.6368,0.275,1.925
+2024,Mixed,Landward,1.175,0.0901,134.6368,0.275,1.925
+2024,Mixed,Landward,1.225,0.0901,134.6368,0.275,1.925
+2024,Mixed,Landward,1.275,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.325,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.375,0.0901,134.6368,0.275,1.925
+2024,Mixed,Landward,1.425,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.475,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.525,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.575,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.625,0.0901,134.6368,0.275,1.925
+2024,Mixed,Landward,1.675,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.725,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.775,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.825,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.875,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.925,0,134.6368,0.275,1.925
+2024,Mixed,Landward,1.975,,134.6368,0.275,1.925

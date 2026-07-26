@@ -1,0 +1,359 @@
+// Google Earth Engine: Global k-means classification of mangrove composites (1987–2024)
+// with post-processing for dieback events and misclassification filtering
+// -----------------------------------------------------------------------------
+// 0. Define study area and helper functions
+// -----------------------------------------------------------------------------
+
+var region = ee.FeatureCollection(geometry);
+Map.centerObject(region, 12);
+
+// 1. Preprocess: sensor-specific SR harmonization & QA_PIXEL mask
+function preprocess(img) {
+  var sensor = img.get('SPACECRAFT_ID');
+  var rawBands = ee.Algorithms.If(
+    ee.List(['LANDSAT_5','LANDSAT_7']).contains(sensor),
+    img.select(['SR_B1','SR_B2','SR_B3','SR_B4','SR_B5','SR_B7']),
+    img.select(['SR_B2','SR_B3','SR_B4','SR_B5','SR_B6','SR_B7'])
+  );
+  var sr = ee.Image(rawBands)
+    .multiply(0.0000275).add(-0.2)
+    .rename(['Blue','Green','Red','NIR','SWIR1','SWIR2']);
+  var qa = img.select('QA_PIXEL');
+  var mask = qa.bitwiseAnd(1 << 3).eq(0) // shadow bit
+           .and(qa.bitwiseAnd(1 << 4).eq(0)); // cloud bit
+  return sr.updateMask(mask).clip(region);
+}
+
+// 2. Add spectral indices: NDVI, MNDWI, MMRI, and NDVI variability
+function addIndices(img) {
+  var ndvi    = img.normalizedDifference(['NIR','Red']).rename('NDVI');
+  var mndwi   = img.normalizedDifference(['Green','SWIR1']).rename('MNDWI');
+  var mmri = mndwi.abs()
+          .subtract(ndvi.abs())
+          .divide(mndwi.abs().add(ndvi.abs()))
+          .rename('MMRI');
+  var ndviVar = ndvi.reduceNeighborhood({
+    reducer: ee.Reducer.stdDev(),
+    kernel: ee.Kernel.square(30)
+  }).rename('NDVI_var');
+  return img.addBands([ndvi, mndwi, mmri, ndviVar]);
+}
+
+// 3. Elevation layer (reprojected to Landsat grid)
+var dem = ee.Image('AU/GA/DEM_1SEC/v10/DEM-S')
+            .clip(region)
+            .reproject({crs: 'EPSG:7844', scale: 30})
+            .rename('elevation');
+
+// 4. Function to build a single-year composite
+function annualComposite(year) {
+  var start = ee.Date.fromYMD(year, 1, 1);
+  var end   = start.advance(1, 'year');
+  var col5 = ee.ImageCollection('LANDSAT/LT05/C02/T1_L2')
+               .filterBounds(region).filterDate(start, end);
+  var col7 = ee.ImageCollection('LANDSAT/LE07/C02/T1_L2')
+               .filterBounds(region)
+               .filterDate(start, end)
+               .filter(ee.Filter.lt(
+                 'system:time_start',
+                 ee.Date.fromYMD(2014, 1, 1).millis()
+               ));
+  var col8 = ee.ImageCollection('LANDSAT/LC08/C02/T1_L2')
+               .filterBounds(region).filterDate(start, end);
+  var col9 = ee.ImageCollection('LANDSAT/LC09/C02/T1_L2')
+               .filterBounds(region).filterDate(start, end);
+
+  return col5.merge(col7).merge(col8).merge(col9)
+    .map(preprocess)
+    .map(addIndices)
+    .median()
+    .clip(region);
+}
+
+// 5. Define feature bands for clustering
+var featureBands = [
+  'Blue','Green','Red','NIR','SWIR1','SWIR2',
+  'NDVI_prev'
+];
+
+// 6. Build pooled training samples
+var yearsTraining = ee.List.sequence(1987, 2024);
+var sampleCollections = yearsTraining.map(function(y) {
+  y = ee.Number(y).toInt();
+  var curr = annualComposite(y);
+  var prev = ee.Image(
+    ee.Algorithms.If(y.eq(1987), curr, annualComposite(y.subtract(1)))
+  );
+
+  var ndviPrev = prev.select('NDVI').rename('NDVI_prev');
+  var dNDVI = ee.Image(
+    ee.Algorithms.If(
+      y.eq(1987),
+      ee.Image(0),
+      curr.select('NDVI').subtract(ndviPrev)
+    )
+  ).rename('dNDVI');
+
+  var comp = curr
+    .addBands([ndviPrev, dNDVI])
+    .addBands(curr.select(['MNDWI','MMRI','NDVI_var']))
+    .addBands(dem);
+
+  var sampleMask = comp.select('MMRI').lt(-0.2)
+    .and(comp.select('NDVI').gt(0.3))
+    .and(comp.select('MNDWI').lt(0.2))
+    // .and(comp.select('elevation').gt(0))
+    .and(comp.select('elevation').lt(12));
+
+  return comp.updateMask(sampleMask)
+    .select(featureBands)
+    .sample({
+      region:    region,
+      scale:     30,
+      numPixels: 2000,
+      tileScale: 4,
+      seed:      y
+    });
+});
+
+var allSamples = ee.FeatureCollection(sampleCollections)
+  .flatten()
+  .filter(ee.Filter.notNull(featureBands));
+
+// 7. Train one global k-means clusterer
+var globalClusterer = ee.Clusterer.wekaKMeans(6)
+  .train({
+    features:        allSamples,
+    inputProperties: featureBands
+  });
+
+// 8. Classify each year using the trained clusterer
+//    Use a client-side JS array for proper band renaming
+var yearList = [];
+for (var yr = 1987; yr <= 2024; yr++) {
+  yearList.push(yr);
+}
+
+var classified = ee.ImageCollection(
+  yearList.map(function(year) {
+    var y = ee.Number(year);
+    var curr = annualComposite(y);
+    var prev = ee.Image(
+      ee.Algorithms.If(y.eq(1987), curr, annualComposite(y.subtract(1)))
+    );
+
+    var ndviPrev = prev.select('NDVI').rename('NDVI_prev');
+    var dNDVI = ee.Image(
+      ee.Algorithms.If(
+        y.eq(1987),
+        ee.Image(0),
+        curr.select('NDVI').subtract(ndviPrev)
+      )
+    ).rename('dNDVI');
+
+    var comp = curr
+      .addBands([ndviPrev, dNDVI])
+      .addBands(curr.select(['MNDWI','MMRI','NDVI_var']))
+      .addBands(dem);
+
+    var finalMask = comp.select('MMRI').lt(-0.2)
+      .and(comp.select('NDVI').gt(0.3))
+      .and(comp.select('MNDWI').lt(0.2))
+      // .and(comp.select('elevation').gt(0))
+      .and(comp.select('elevation').lt(12));
+
+    // cluster → offset → mask → rename
+    return comp.select(featureBands)
+      .cluster(globalClusterer)
+      .add(1)
+      .toInt8()
+      .updateMask(finalMask)
+      .rename('class_' + year);
+  })
+);
+
+// 9. POST-PROCESSING: Handle dieback and misclassification
+// -----------------------------------------------------------------------------
+// Convert to multiband image for processing
+var rawMultiBand = classified.toBands().unmask(0).int8();
+
+// **NEW**: rename bands so they’re “class_1987”, “class_1988”, … instead of “0_class_1987”, etc.
+var rawBandNames = yearList.map(function(y) { return 'class_' + y; });
+rawMultiBand = rawMultiBand.rename(rawBandNames);
+
+// Function to filter misclassified pixels
+function filterMisclassified(multiBand, minYears) {
+  minYears = minYears || 3;
+  var validCount = multiBand.gt(0).reduce(ee.Reducer.sum());
+  var sufficientDataMask = validCount.gte(minYears);
+  return multiBand.updateMask(sufficientDataMask);
+}
+
+// Function to process dieback events
+function processDieback(multiBand) {
+  var bandNames = multiBand.bandNames();
+  var numYears = bandNames.size();
+  
+  // Initialize processed image with first year
+  var firstBand = multiBand.select([0]);
+  var processed = firstBand;
+  
+  // Process each subsequent year
+  for (var i = 1; i < yearList.length; i++) {
+    var currentBand = multiBand.select([i]);
+    var prevProcessedBand = processed.select([i-1]);
+    
+    // Identify dieback: previous year had class (1-5), current year is 0 (NA)
+    var hadClass = prevProcessedBand.gt(0).and(prevProcessedBand.lt(11)); // Was valid class (1-5)
+    var nowNA = currentBand.eq(0); // Now is NA
+    var isDieback = hadClass.and(nowNA);
+    
+    // For dieback pixels, get the original class and add 10
+    var originalClass = prevProcessedBand.mod(10); // Get base class (removes dieback flag if present)
+    var diebackClass = originalClass.add(10); // Add dieback flag (10)
+    
+    // Identify recovery: current year has valid class, previous was dieback (11-16)
+    var wasInDieback = prevProcessedBand.gte(11).and(prevProcessedBand.lte(16));
+    var nowHasClass = currentBand.gt(0);
+    var isRecovery = wasInDieback.and(nowHasClass);
+    
+    // Identify continued dieback: previous was dieback, current is still NA
+    var continuedDieback = wasInDieback.and(currentBand.eq(0));
+    
+    // Build the processed band for this year
+    var processedBand = ee.Image(0) // Start with 0 (NA)
+      .where(currentBand.gt(0).and(isDieback.not()).and(isRecovery.not()), currentBand) // Normal classification
+      .where(isDieback, diebackClass) // New dieback
+      .where(continuedDieback, prevProcessedBand) // Continue dieback state
+      .where(isRecovery, currentBand) // Recovery to normal class
+      .rename('class_' + yearList[i]);
+    
+    processed = processed.addBands(processedBand);
+  }
+  
+  return processed;
+}
+
+// Apply post-processing
+print('Starting post-processing...');
+var filteredMultiBand  = filterMisclassified(rawMultiBand, 3);
+print('Misclassification filtering complete');
+var processedMultiBand = processDieback(filteredMultiBand);
+print('Dieback processing complete');
+
+// 10. Export processed results
+Export.image.toDrive({
+  image:          processedMultiBand,
+  description:    '20250805v2b_limmen_classification',
+  folder:         '20250805v2b_limmen_classification',
+  fileNamePrefix: '20250805v2b_limmen_classification_processed',
+  region:         region.geometry(),
+  scale:          30,
+  crs:            'EPSG:7844',
+  maxPixels:      1e13,
+  fileFormat:     'GeoTIFF',
+  formatOptions:  {cloudOptimized: true, noData: 0}
+});
+
+// Also export the raw (unprocessed) version for comparison
+Export.image.toDrive({
+  image:          rawMultiBand,
+  description:    '20250805v2b_limmen_classification',
+  folder:         '20250805v2b_limmen_classification',
+  fileNamePrefix: '20250805v2b_limmen_classification_raw',
+  region:         region.geometry(),
+  scale:          30,
+  crs:            'EPSG:7844',
+  maxPixels:      1e13,
+  fileFormat:     'GeoTIFF',
+  formatOptions:  {cloudOptimized: true, noData: 0}
+});
+
+// 11. Print statistics
+var rawStats = yearList.map(function(year) {
+  var bandName = 'class_' + year;
+  var count = rawMultiBand.select(bandName).gt(0)
+    .reduceRegion({
+      reducer:   ee.Reducer.count(),
+      geometry:  region,
+      scale:     30,
+      maxPixels: 1e13
+    }).get(bandName);
+  return ee.Feature(null, {year: year, raw_count: count});
+});
+
+var processedStats = yearList.map(function(year) {
+  var bandName = 'class_' + year;
+  var totalCount = processedMultiBand.select(bandName).gt(0)
+    .reduceRegion({
+      reducer:   ee.Reducer.count(),
+      geometry:  region,
+      scale:     30,
+      maxPixels: 1e13
+    }).get(bandName);
+  
+  var diebackCount = processedMultiBand.select(bandName).gte(11).and(processedMultiBand.select(bandName).lte(15))
+    .reduceRegion({
+      reducer:   ee.Reducer.count(),
+      geometry:  region,
+      scale:     30,
+      maxPixels: 1e13
+    }).get(bandName);
+  
+  return ee.Feature(null, {
+    year: year, 
+    processed_total: totalCount,
+    dieback_count: diebackCount
+  });
+});
+
+// print('Raw pixel counts per year', ee.FeatureCollection(rawStats));
+// print('Processed pixel counts per year', ee.FeatureCollection(processedStats));
+
+// 12. Visualization examples
+var firstYear  = ee.Number(2014);
+var firstComp  = annualComposite(firstYear);
+var ndviFirst  = firstComp.select('NDVI');
+var mndwiFirst = firstComp.select('MNDWI');
+var mmriFirst  = firstComp.select('MMRI');
+var elevFirst  = dem;
+
+Map.addLayer(ndviFirst,  {min:-0.2, max:0.8, palette:['red','yellow','green']}, 'NDVI 2014');
+Map.addLayer(mndwiFirst, {min:-0.2, max:0.8, palette:['red','yellow','green']}, 'MNDWI 2014');
+Map.addLayer(mmriFirst,  {min:-0.5, max:0.5, palette:['blue','white','red']}, 'MMRI 2014');
+Map.addLayer(elevFirst,  {min:0,    max:10,  palette:['blue','cyan','yellow','red']}, 'Elevation 2014');
+
+// Visualize mask components
+var ndviMask  = firstComp.select('NDVI').gt(0.3);
+var mndwiMask = firstComp.select('MNDWI').lt(0.2);
+var mmriMask  = firstComp.select('MMRI').lt(-0.2);
+var elevMask  = dem.lt(13);
+
+Map.addLayer(ndviMask.selfMask(),  {palette:['green']}, 'NDVI > 0.3');
+Map.addLayer(mndwiMask.selfMask(), {palette:['aqua']},  'MNDWI < 0.2');
+Map.addLayer(mmriMask.selfMask(),  {palette:['blue']},  'MMRI < -0.2');
+Map.addLayer(elevMask.selfMask(),  {palette:['red']},   'Elevation < 8m');
+
+var combinedMask = ndviMask.and(mndwiMask).and(mmriMask).and(elevMask);
+Map.addLayer(combinedMask.selfMask(), {palette:['yellow']}, 'Combined Mask');
+
+// Visualize classification results for comparison
+var exampleYear = 'class_2020';
+if (rawMultiBand.bandNames().contains(exampleYear)) {
+  // Raw classification
+  var rawClass = rawMultiBand.select(exampleYear);
+  Map.addLayer(rawClass.selfMask(), 
+    {min: 1, max: 5, palette: ['red', 'orange', 'yellow', 'lightgreen', 'darkgreen']}, 
+    'Raw Classification 2020');
+  
+  // Processed classification (including dieback)
+  var processedClass = processedMultiBand.select(exampleYear);
+  Map.addLayer(processedClass.selfMask(), 
+    {min: 1, max: 15, palette: ['red', 'orange', 'yellow', 'lightgreen', 'darkgreen', 
+                               'white', 'white', 'white', 'white', 'white',
+                               'darkred', 'darkorange', 'gold', 'lime', 'forestgreen']}, 
+    'Processed Classification 2020 (1-5: normal, 11-15: dieback)');
+}
+
+print('Processing complete! Check exports for full time series.');
+print('Legend: Classes 1-5 = Normal mangrove types, Classes 11-15 = Dieback states');

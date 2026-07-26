@@ -1,0 +1,151 @@
+year,zone,species,disturbed_ha,mean_elev,sd_elev,n_pixels
+2010,Seaward,All mangroves,0,,,0
+2011,Seaward,All mangroves,1.891,0.729,0.297,21
+2012,Seaward,All mangroves,2.882,0.758,0.3,32
+2013,Seaward,All mangroves,5.674,0.843,0.275,63
+2014,Seaward,All mangroves,6.754,0.897,0.208,75
+2015,Seaward,All mangroves,23.325,0.828,0.182,259
+2016,Seaward,All mangroves,116.983,0.743,0.167,1299
+2017,Seaward,All mangroves,102.754,0.735,0.164,1141
+2018,Seaward,All mangroves,94.919,0.733,0.168,1054
+2019,Seaward,All mangroves,120.135,0.752,0.18,1334
+2020,Seaward,All mangroves,115.543,0.752,0.18,1283
+2021,Seaward,All mangroves,62.679,0.73,0.194,696
+2022,Seaward,All mangroves,48.631,0.708,0.195,540
+2023,Seaward,All mangroves,42.147,0.714,0.2,468
+2024,Seaward,All mangroves,36.563,0.7,0.201,406
+2010,Landward,All mangroves,0,,,0
+2011,Landward,All mangroves,34.402,0.946,0.143,382
+2012,Landward,All mangroves,51.604,0.949,0.129,573
+2013,Landward,All mangroves,74.208,0.956,0.117,824
+2014,Landward,All mangroves,114.374,0.936,0.106,1270
+2015,Landward,All mangroves,183.178,0.92,0.1,2034
+2016,Landward,All mangroves,389.772,0.882,0.097,4328
+2017,Landward,All mangroves,286.384,0.883,0.101,3180
+2018,Landward,All mangroves,276.478,0.882,0.101,3070
+2019,Landward,All mangroves,453.622,0.887,0.102,5037
+2020,Landward,All mangroves,468.753,0.884,0.101,5205
+2021,Landward,All mangroves,231.179,0.876,0.109,2567
+2022,Landward,All mangroves,166.877,0.858,0.111,1853
+2023,Landward,All mangroves,162.375,0.865,0.116,1803
+2024,Landward,All mangroves,130.855,0.856,0.119,1453
+2010,Seaward,Rhizophora,0,,,0
+2011,Seaward,Rhizophora,0,,,0
+2012,Seaward,Rhizophora,0,,,0
+2013,Seaward,Rhizophora,0,,,0
+2014,Seaward,Rhizophora,0,,,0
+2015,Seaward,Rhizophora,0.09,0.81,0,1
+2016,Seaward,Rhizophora,3.152,0.857,0.082,35
+2017,Seaward,Rhizophora,2.432,0.838,0.07,27
+2018,Seaward,Rhizophora,2.252,0.826,0.075,25
+2019,Seaward,Rhizophora,7.835,0.863,0.106,87
+2020,Seaward,Rhizophora,7.385,0.849,0.105,82
+2021,Seaward,Rhizophora,3.783,0.817,0.107,42
+2022,Seaward,Rhizophora,2.702,0.8,0.112,30
+2023,Seaward,Rhizophora,2.342,0.806,0.116,26
+2024,Seaward,Rhizophora,1.711,0.803,0.1,19
+2010,Landward,Rhizophora,0,,,0
+2011,Landward,Rhizophora,0,,,0
+2012,Landward,Rhizophora,0,,,0
+2013,Landward,Rhizophora,0,,,0
+2014,Landward,Rhizophora,0,,,0
+2015,Landward,Rhizophora,0,,,0
+2016,Landward,Rhizophora,8.466,0.827,0.076,94
+2017,Landward,Rhizophora,5.944,0.801,0.07,66
+2018,Landward,Rhizophora,5.584,0.794,0.065,62
+2019,Landward,Rhizophora,15.22,0.847,0.068,169
+2020,Landward,Rhizophora,18.372,0.858,0.07,204
+2021,Landward,Rhizophora,10.087,0.831,0.07,112
+2022,Landward,Rhizophora,7.295,0.805,0.06,81
+2023,Landward,Rhizophora,6.394,0.794,0.055,71
+2024,Landward,Rhizophora,5.494,0.781,0.047,61
+2010,Seaward,Dense Avicennia,0,,,0
+2011,Seaward,Dense Avicennia,0,,,0
+2012,Seaward,Dense Avicennia,0,,,0
+2013,Seaward,Dense Avicennia,0,,,0
+2014,Seaward,Dense Avicennia,0.18,0.78,0.087,2
+2015,Seaward,Dense Avicennia,2.432,0.767,0.11,27
+2016,Seaward,Dense Avicennia,59.347,0.768,0.143,659
+2017,Seaward,Dense Avicennia,50.252,0.763,0.139,558
+2018,Seaward,Dense Avicennia,44.848,0.76,0.143,498
+2019,Seaward,Dense Avicennia,56.015,0.774,0.153,622
+2020,Seaward,Dense Avicennia,53.224,0.775,0.155,591
+2021,Seaward,Dense Avicennia,24.676,0.724,0.176,274
+2022,Seaward,Dense Avicennia,19.632,0.704,0.18,218
+2023,Seaward,Dense Avicennia,16.931,0.704,0.177,188
+2024,Seaward,Dense Avicennia,14.319,0.692,0.178,159
+2010,Landward,Dense Avicennia,0,,,0
+2011,Landward,Dense Avicennia,0,,,0
+2012,Landward,Dense Avicennia,0,,,0
+2013,Landward,Dense Avicennia,0,,,0
+2014,Landward,Dense Avicennia,0.09,0.638,0,1
+2015,Landward,Dense Avicennia,20.263,0.846,0.082,225
+2016,Landward,Dense Avicennia,213.078,0.851,0.082,2366
+2017,Landward,Dense Avicennia,160.934,0.85,0.083,1787
+2018,Landward,Dense Avicennia,152.108,0.849,0.084,1689
+2019,Landward,Dense Avicennia,246.939,0.857,0.085,2742
+2020,Landward,Dense Avicennia,261.71,0.853,0.083,2906
+2021,Landward,Dense Avicennia,124.28,0.83,0.087,1380
+2022,Landward,Dense Avicennia,96.993,0.814,0.087,1077
+2023,Landward,Dense Avicennia,83.574,0.806,0.087,928
+2024,Landward,Dense Avicennia,68.625,0.792,0.08,762
+2010,Seaward,Sparse Avicennia,0,,,0
+2011,Seaward,Sparse Avicennia,1.891,0.729,0.297,21
+2012,Seaward,Sparse Avicennia,2.882,0.758,0.3,32
+2013,Seaward,Sparse Avicennia,4.593,0.83,0.297,51
+2014,Seaward,Sparse Avicennia,5.403,0.901,0.221,60
+2015,Seaward,Sparse Avicennia,14.229,0.838,0.206,158
+2016,Seaward,Sparse Avicennia,28.187,0.714,0.216,313
+2017,Seaward,Sparse Avicennia,25.846,0.701,0.209,287
+2018,Seaward,Sparse Avicennia,25.846,0.704,0.213,287
+2019,Seaward,Sparse Avicennia,31.159,0.706,0.225,346
+2020,Seaward,Sparse Avicennia,30.619,0.709,0.225,340
+2021,Seaward,Sparse Avicennia,19.452,0.723,0.233,216
+2022,Seaward,Sparse Avicennia,15.22,0.701,0.237,169
+2023,Seaward,Sparse Avicennia,12.788,0.72,0.251,142
+2024,Seaward,Sparse Avicennia,11.257,0.698,0.251,125
+2010,Landward,Sparse Avicennia,0,,,0
+2011,Landward,Sparse Avicennia,30.71,0.94,0.138,341
+2012,Landward,Sparse Avicennia,44.309,0.947,0.128,492
+2013,Landward,Sparse Avicennia,54.395,0.953,0.12,604
+2014,Landward,Sparse Avicennia,83.484,0.932,0.109,927
+2015,Landward,Sparse Avicennia,100.324,0.926,0.105,1114
+2016,Landward,Sparse Avicennia,95.911,0.924,0.102,1065
+2017,Landward,Sparse Avicennia,74.928,0.933,0.104,832
+2018,Landward,Sparse Avicennia,75.558,0.933,0.106,839
+2019,Landward,Sparse Avicennia,95.371,0.929,0.114,1059
+2020,Landward,Sparse Avicennia,94.29,0.93,0.113,1047
+2021,Landward,Sparse Avicennia,61.689,0.942,0.109,685
+2022,Landward,Sparse Avicennia,41.696,0.937,0.113,463
+2023,Landward,Sparse Avicennia,47.73,0.941,0.111,530
+2024,Landward,Sparse Avicennia,39.986,0.943,0.115,444
+2010,Seaward,Mixed,0,,,0
+2011,Seaward,Mixed,0,,,0
+2012,Seaward,Mixed,0,,,0
+2013,Seaward,Mixed,1.081,0.894,0.142,12
+2014,Seaward,Mixed,1.171,0.896,0.143,13
+2015,Seaward,Mixed,6.574,0.831,0.143,73
+2016,Seaward,Mixed,26.296,0.703,0.15,292
+2017,Seaward,Mixed,24.225,0.701,0.146,269
+2018,Seaward,Mixed,21.974,0.701,0.147,244
+2019,Seaward,Mixed,25.126,0.723,0.166,279
+2020,Seaward,Mixed,24.315,0.726,0.166,270
+2021,Seaward,Mixed,14.769,0.727,0.18,164
+2022,Seaward,Mixed,11.077,0.701,0.167,123
+2023,Seaward,Mixed,10.086,0.701,0.172,112
+2024,Seaward,Mixed,9.276,0.697,0.172,103
+2010,Landward,Mixed,0,,,0
+2011,Landward,Mixed,3.692,0.993,0.171,41
+2012,Landward,Mixed,7.295,0.964,0.132,81
+2013,Landward,Mixed,19.813,0.964,0.106,220
+2014,Landward,Mixed,30.8,0.947,0.095,342
+2015,Landward,Mixed,62.591,0.935,0.086,695
+2016,Landward,Mixed,72.317,0.922,0.097,803
+2017,Landward,Mixed,44.579,0.927,0.103,495
+2018,Landward,Mixed,43.228,0.922,0.098,480
+2019,Landward,Mixed,96.092,0.927,0.105,1067
+2020,Landward,Mixed,94.381,0.928,0.104,1048
+2021,Landward,Mixed,35.123,0.933,0.103,390
+2022,Landward,Mixed,20.893,0.925,0.103,232
+2023,Landward,Mixed,24.676,0.933,0.097,274
+2024,Landward,Mixed,16.751,0.934,0.101,186
